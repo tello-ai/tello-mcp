@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tello": {
+      "url": "https://mcp.telloai.io/api/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_TELLO_API_KEY>"
+      }
+    }
+  }
+}

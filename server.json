@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.telloai/tello-voice",
+  "title": "Tello Voice — AI Phone Calling & Voice Agent MCP",
+  "description": "Remote MCP server for Tello Voice: place real Korean 070/SIP phone calls, track call status, fetch transcripts/summaries, and build multi-agent voice crews from Claude, ChatGPT, or Cursor.",
+  "version": "1.0.0",
+  "websiteUrl": "https://telloai.io",
+  "repository": {
+    "url": "https://github.com/tello-ai/tello-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.telloai.io/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer API key (`Bearer <YOUR_TELLO_API_KEY>`) when not using OAuth 2.0",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
